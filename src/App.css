@@ -1,0 +1,121 @@
+/* App.css */
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f9fafb; /* very light gray background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.app-container {
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #2d3436; /* dark gray text */
+  font-weight: 600;
+}
+
+.calculator {
+  background-color: #ffffff; /* clean white calculator */
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb; /* subtle gray border */
+  display: inline-block;
+  width: 340px;
+}
+
+.display {
+  background-color: #f1f3f5; /* very soft gray */
+  color: #1e272e; /* almost black */
+  font-size: 28px;
+  font-weight: 500;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  text-align: center;
+  width: 100%;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid #dfe6e9;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  grid-gap: 12px;
+  justify-content: center;
+}
+
+button {
+  font-size: 20px;
+  width: 70px;
+  height: 70px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Default number buttons */
+.buttons button {
+  background-color: #f8f9fa; 
+  color: #2d3436;
+  border: 1px solid #e5e7eb;
+}
+
+.buttons button:hover {
+  background-color: #e9ecef;
+}
+
+/* Operators */
+.buttons button:nth-child(4n) {
+  background-color: #e9ecef;
+  color: #2d3436;
+}
+
+/* Clear button (C) */
+button:nth-child(13) {
+  background-color: #f8d7da; /* very soft pastel red */
+  color: #721c24;
+}
+
+button:nth-child(13):hover {
+  background-color: #f5c6cb;
+}
+
+/* Equals button (=) */
+button:nth-child(15) {
+  background-color: #d6eaf8; /* very soft pastel blue */
+  color: #154360;
+}
+
+button:nth-child(15):hover {
+  background-color: #aed6f1;
+}
+
+/* Surname button */
+.surname-btn {
+  margin-top: 20px;
+  width: 100%;
+  height: 55px;
+  background-color: #f1f3f5;
+  color: #2d3436;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: 1px solid #dfe6e9;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.surname-btn:hover {
+  background-color: #e9ecef;
+}
